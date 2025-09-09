@@ -20,7 +20,7 @@ With more than 10 years of experience as a full stack developer, I specialize in
 - **Pong – License Management SaaS**: Full Stack Developer  
   Created an MVP for license management and budgeting with comprehensive dashboards and integrations.  
 
-- **Systeam Web – Low-Code Platform**: CTO & Full Stack Developer  
+- **Dalmark - Systeam Web – Low-Code Platform**: CTO & Full Stack Developer  
   Led development of a low-code B2B platform used by 5,000+ daily users and delivered 100+ client projects.  
 
 - **Dalmark – Full Stack Developer**  
